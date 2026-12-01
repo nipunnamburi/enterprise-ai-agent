@@ -9,6 +9,8 @@
 
 A production-grade, full-stack **Autonomous AI Agent Platform** architected for complex enterprise research, policy compliance verification, deterministic mathematical analysis, structured business data retrieval, and multi-step workflow automation.
 
+**Live Deployment (Backend API):** [https://enterprise-ai-agent-1.onrender.com](https://enterprise-ai-agent-1.onrender.com) (API Docs: [`/docs`](https://enterprise-ai-agent-1.onrender.com/docs))
+
 This system runs natively with Python (`venv`) and Node.js, leveraging a **LangGraph StateGraph** with PostgreSQL checkpointing (`langgraph-checkpoint-postgres`), Human-in-the-Loop (HITL) `interrupt()` approval gates, **MCP tool adapters** (`langchain-mcp-adapters`), **PostgreSQL + `pgvector`** hybrid search (HNSW + GIN `tsvector` with RRF), **ARQ + Redis** async **Docling** ingestion, **OpenTelemetry / Langfuse** tracing, and **DeepEval** CI evaluations.
 
 ---
